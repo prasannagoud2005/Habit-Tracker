@@ -15,7 +15,7 @@ Habit Tracker ![Build Status](https://github.com/prasannagoud2005/habit-tracker/
 * [Setting up Habit Tracker Locally](https://github.com/prasannagoud2005/habit-tracker/wiki/Setting-Up-Habit-Tracker-for-Local-Development) - how to set up a local install of Habit Tracker for development and testing.
 
 **Interested in contributing to Habit Tracker’s mobile apps?** Visit the links below for our mobile repositories.
-* **Android:** https://github.com/prasannagoud2005/habitica-android
+* **Android:** https://github.com/prasannagoud2005/Habit-Tracker
 * **iOS:** https://github.com/prasannagoud2005/habitica-ios
 
 Habit Tracker's code is licensed as described at https://github.com/prasannagoud2005/habit-tracker/blob/develop/LICENSE
